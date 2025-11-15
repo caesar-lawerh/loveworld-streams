@@ -1,0 +1,119 @@
+﻿Film streaming app
+Project Overview
+A cross-platform film streaming app built with Flutter, allowing users to explore and watch your team’s films seamlessly. It includes user login, a film catalogue, detailed film pages, and a smooth custom video player, all managed through a powerful admin dashboard.
+
+
+Key features:
+1. User Authentication (Signup, Login, Logout)
+
+2. User Profile Management (Edit Profile, View Watch History)
+
+3. Home Screen (Featured & Trending Films)
+
+4. Film Catalogue (Filter, Search, and Browse by Genre)
+
+5. Film Details Page (Description, Cast, Duration, Trailer)
+
+6. Video Player (Custom Controls, Subtitles, Next Episode Prompt)
+
+7. Watchlist / “My List” Feature
+
+8. Download Option (Optional for Offline Viewing)
+
+9. Admin Dashboard (Manage Users, Films, and Analytics)
+
+10. Push Notifications (New Releases & Updates)
+
+11. Dark/Light Mode (Optional)
+
+12. App Deployment (Android & iOS)
+
+
+Estimated Pages:
+   1. Splash Screen
+
+   2. Onboarding (optional)
+
+   3. Login / Signup Screen
+
+   4. Home Screen
+
+   5. Film Catalogue / Browse Screen
+
+   6. Film Details Screen
+
+   7. Video Player Screen
+
+   8. Watchlist / My List Screen
+
+   9. Search Screen
+
+   10. Profile Screen
+
+   11. Settings Screen
+
+   12. Admin Dashboard (Web)
+________________
+
+
+
+
+Technology Stack
+Layer
+	Technology
+	Mobile App
+	Flutter
+	Frontend
+	Next.js (React.js)
+	Backend
+	Nest.js (modular) + Express.js
+	Database
+	Supabase (PostgreSQL + real-time)
+	Authentication
+	Supabase Auth / OAuth / Email
+	Design
+	Figma
+	
+
+Development Timeline
+Phase
+	Task
+	Duration
+	Cost (USD)
+	Phase 1
+	UI/UX Design & Prototype
+	30 days
+	$1800
+	Phase 2
+	Frontend Development
+	18 days
+	$1000
+	Phase 3
+	Backend Development (Database, API Integrations) 
+	25 days
+	$1500
+	Phase 4
+	Testing & Deployment
+	5 days
+	$200
+	Total
+	
+
+	78 days
+	$4,500
+	Summary of Screens, Pages, Cost, and Timeline
+      * Number of Pages: 15-25
+
+      * Total Cost: $4,500 USD (Additional charges for increased features or pages)
+
+      * Timeline: 78 days, including development, integration, testing, and deployment.
+
+
+Additionally, you’ll get:
+✔ Fully responsive and mobile-friendly design 
+✔ Unlimited revisions for complete satisfaction 
+✔ 24/7 support throughout the project 
+✔ 30 days of post-delivery assistance 
+✔ Assistance with updating content, images, or text whenever needed
+✔ Instant, quick Zoom meetings on Fiverr for faster communication
+✔  Helping with hosting/domain setup or troubleshooting
